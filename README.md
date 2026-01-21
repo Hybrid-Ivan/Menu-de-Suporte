@@ -1,2 +1,1 @@
-# Menu-de-Suporte
-Script em Batch que centraliza tarefas de manutenção em Windows: diagnóstico de sistema, limpeza, verificação de discos, atualização do Windows e programas via winget, geração de relatórios detalhados e compactados em ZIP.
+Batch script for Windows that provides an interactive technical support menu, bringing together diagnostic, maintenance, and system repair tools. Includes integrity checks (SFC/DISM), temporary file and DNS cleanup, disk, memory, and network diagnostics, Windows and program updates, service management, and generation of a complete computer health report in ZIP format.
